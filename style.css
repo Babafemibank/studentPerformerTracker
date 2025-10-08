@@ -1,0 +1,168 @@
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    margin: 0;
+    background: #899bb6;
+    color: #000000;
+}
+
+.container {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 20px
+}
+
+h1 {
+    margin: 0 0 18px
+}
+
+.card {
+    background: #6d71a7;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(20, 20, 20, 0.06);
+    margin-bottom: 16px
+}
+
+form .row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    flex: 1;
+    min-width: 150px
+}
+.imgProfile{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+input[type="text"],
+input[type="number"],
+input[type="url"],
+input[type="search"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #e6e9ef
+}
+
+.actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    background: #111827;
+    color: #fff
+}
+
+button#clearForm {
+    background: #6b7280
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px
+}
+
+#search {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #e6e9ef
+}
+
+#studentsTable {
+    width: 100%;
+    border-collapse: collapse
+}
+
+#studentsTable thead th {
+    background: #f3f4f6;
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #e6e9ef
+}
+
+#studentsTable tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle
+}
+
+.profile-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600
+}
+
+.badge.excellent {
+    background: green
+}
+
+.badge.good {
+    background: yellow;
+    color: #111
+}
+
+.badge.needs {
+    background: red
+}
+
+.action-btn {
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 6px
+}
+
+.action-btn:hover {
+    color: #000000
+}
+
+.note {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 10px
+}
+.fa-solid{
+    color: red;
+    padding-left: 1rem;
+    
+}
+@media (max-width:700px) {
+    .row {
+        flex-direction: column
+    }
+}
